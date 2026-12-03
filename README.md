@@ -4,7 +4,7 @@ Shopify & WordPress developer · Ecommerce operations · DTCUP
 
 I'm based in Shanghai, China, with 10 years of experience in ecommerce website development and operations. I work on the storefront, the tools behind it, and the day-to-day problems that show up after launch.
 
-My work includes Monument Grills website operations and DTCUP's ecommerce apps and tools. Having worked on both development and operations, I tend to start with what a customer or teammate needs to finish: find the right product, place an order, manage an account, or get a useful answer.
+My work includes DTCUP's ecommerce apps and tools. Having worked on both development and operations, I tend to start with what a customer or teammate needs to finish: find the right product, place an order, manage an account, or get a useful answer.
 
 ## What I work on
 
@@ -15,30 +15,6 @@ My work includes Monument Grills website operations and DTCUP's ecommerce apps a
 - Ecommerce operations: connecting website changes with advertising, content, customer service and reporting.
 
 ## Selected project work
-
-### Monument Grills: ongoing Shopify storefront operations
-
-Monument Grills needs a storefront that can keep up with product updates and seasonal campaigns. My work covers ongoing storefront iteration, merchandising, campaign pages and technical content maintenance.
-
-I connect the visible page work with release checks: product information needs to stay accurate, page changes need to work across screen sizes, and customers need to be able to continue through the shopping path. For product-content changes, I retain the affected fields and check the saved and rendered output.
-
-One documented terminology update covered 42 metafields across 17 products and 24 text fields across 14 metaobjects. The work preserved product specifications and canonical routes. This is the scope of that release, rather than a claim about the size of the entire website.
-
-Deliverables include implemented storefront changes, before/after records, targeted acceptance checks and rollback information. The case illustrates ongoing ecommerce operations; it does not attribute a sales or traffic increase to an individual change.
-
-![Monument Grills Shopify storefront and summary of the operations work](monument-operations.png)
-
-### Didasou: responsive Shopify theme repair
-
-A campaign built in PageFly was inheriting typography from the Shopify theme. The resulting headline and offer hierarchy no longer matched the merchant's intended design, including on smaller screens.
-
-I corrected the inherited styling while keeping PageFly's merchant-controlled sizing. The repair focused on the affected styling so that the campaign content and page-builder controls remained usable.
-
-The delivery record includes desktop before/after screenshots at 1440 px and mobile comparisons at 390 px, saved CSS readback, and responsive checks in Chrome and WebKit. It shows a concrete layout repair with a visible comparison and a scoped rollback.
-
-This kind of work is useful when a page looks right in the builder but changes after it is placed inside the live theme.
-
-![Didasou campaign banner before and after the typography repair](didasou-beforeafter.png)
 
 ### DTCUP AI Blog Post: a Shopify merchant workflow
 
@@ -58,6 +34,8 @@ The merchant chooses which products and knowledge the assistant can use, adds Q&
 
 My work on the DTCUP product covers the connected merchant workflow: preparing knowledge, testing the assistant, configuring the storefront experience and reviewing conversations. The project combines an embedded Shopify interface with a customer-facing widget and explicit knowledge controls.
 
+![DTCUP AI Chat product-selection conversation](https://cdn.shopify.com/app-store/listing_images/08dddc10c18deb5c0ca6688281f314ec/promotional_image/CIen-tuOnZgDEAE=.png?height=720&width=1280)
+
 [View DTCUP AI Chat & FAQs on Shopify](https://apps.shopify.com/faq-studio)
 
 ### DTCUP Intelligence: connected ecommerce and marketing analysis
@@ -68,8 +46,32 @@ The product work brings together reporting, attribution and the operating questi
 
 My work includes the workspace interface and the connections between data access, reporting and marketing decisions. The focus is on making evidence usable for the team: understanding what a result measures, checking the relevant context and carrying that understanding into the next operating decision.
 
+![DTCUP Intelligence workspace navigation and reporting entry points](intelligence-workspace.png)
+
 [Explore DTCUP Intelligence](https://app.dtcup.com/)
 
+
+### Spin & Win: a configurable Shopify promotion app
+
+A prize wheel needs more than an animation. The storefront experience has to connect a subscription, an eligible prize and a usable reward, while leaving the shopping flow intact.
+
+I developed the customer-facing wheel and merchant controls for prizes, probabilities, campaign appearance and widget placement. The work includes Black Friday and Christmas styles, scoped custom CSS, and promotion copy with live preview. Discount handling respects Shopify eligibility and minimum-purchase rules; previously awarded prizes retain their original terms when campaign settings change.
+
+The app also distinguishes a copied or claimed reward from a discount that has actually been used. Responsive layout and cart-layer checks keep the promotion from covering essential shopping controls.
+
+![Spin and Win Christmas campaign interface with prize wheel and subscription form](spin-win-popup.png)
+
+### DTCUP Account: orders, support and customer rewards
+
+A customer account should help someone finish a task after a purchase: check an order, track delivery, find a manual or start a service request. DTCUP Account brings these paths into one customer-facing workspace.
+
+My development work covers order navigation, order details, product ownership, returns and service, profile information and shipping addresses. The account experience also includes gift-card balances, activity history and points, with a route into rewards and redemption. These features are grouped around customer tasks rather than split across unrelated pages.
+
+The screenshots show the implemented account interface with demo orders and sample balances. They illustrate the customer experience without exposing customer records or presenting sample figures as business results.
+
+![DTCUP Account order dashboard with demo orders and customer-service navigation](account-orders.png)
+
+![DTCUP Account gift-card balance, activity and points interface with sample balances](account-rewards.png)
 
 For more project context, visit my [portfolio](https://introduce.dtcup.com). For a similar project, send the current URL, the problem you want to solve and the expected result through [DTCUP](https://dtcup.com).
 

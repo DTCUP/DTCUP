@@ -50,6 +50,27 @@ The case materials show the actual creation and editing interfaces used in the p
 
 ![DTCUP AI Blog Post article brief and merchant controls](dtcup-app-create.png)
 
+### DTCUP AI Chat & FAQs: product answers and merchant support
+
+Shoppers often need an answer while they are comparing products. DTCUP AI Chat & FAQs brings product questions, approved knowledge and common answers into one Shopify app.
+
+The merchant chooses which products and knowledge the assistant can use, adds Q&A, web pages or files, and tests conversations inside Shopify. Instructions and tone can be refined before the chat widget is used on the storefront. Customer conversations are available in an inbox for review, while a searchable FAQ hub and page-specific FAQs keep recurring answers easy to find.
+
+My work on the DTCUP product covers the connected merchant workflow: preparing knowledge, testing the assistant, configuring the storefront experience and reviewing conversations. The project combines an embedded Shopify interface with a customer-facing widget and explicit knowledge controls.
+
+[View DTCUP AI Chat & FAQs on Shopify](https://apps.shopify.com/faq-studio)
+
+### DTCUP Intelligence: connected ecommerce and marketing analysis
+
+An ecommerce team can have plenty of reports and still struggle to decide what to do next. DTCUP Intelligence is a connected workspace for reviewing business and marketing data in the context of those decisions.
+
+The product work brings together reporting, attribution and the operating questions behind acquisition, conversion, retention and profitability. A useful analysis needs clear date ranges and metric definitions, with a way to inspect the information behind a summary before acting on it.
+
+My work includes the workspace interface and the connections between data access, reporting and marketing decisions. The focus is on making evidence usable for the team: understanding what a result measures, checking the relevant context and carrying that understanding into the next operating decision.
+
+[Explore DTCUP Intelligence](https://app.dtcup.com/)
+
+
 For more project context, visit my [portfolio](https://introduce.dtcup.com). For a similar project, send the current URL, the problem you want to solve and the expected result through [DTCUP](https://dtcup.com).
 
 

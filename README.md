@@ -14,6 +14,45 @@ My work includes Monument Grills website operations and DTCUP's ecommerce apps a
 - AI-assisted tools: customer-service workflows, knowledge access and browser automation, with human review where it matters.
 - Ecommerce operations: connecting website changes with advertising, content, customer service and reporting.
 
+## Selected project work
+
+### Monument Grills: ongoing Shopify storefront operations
+
+Monument Grills needs a storefront that can keep up with product updates and seasonal campaigns. My work covers ongoing storefront iteration, merchandising, campaign pages and technical content maintenance.
+
+I connect the visible page work with release checks: product information needs to stay accurate, page changes need to work across screen sizes, and customers need to be able to continue through the shopping path. For product-content changes, I retain the affected fields and check the saved and rendered output.
+
+One documented terminology update covered 42 metafields across 17 products and 24 text fields across 14 metaobjects. The work preserved product specifications and canonical routes. This is the scope of that release, rather than a claim about the size of the entire website.
+
+Deliverables include implemented storefront changes, before/after records, targeted acceptance checks and rollback information. The case illustrates ongoing ecommerce operations; it does not attribute a sales or traffic increase to an individual change.
+
+![Monument Grills Shopify storefront and summary of the operations work](monument-operations.png)
+
+### Didasou: responsive Shopify theme repair
+
+A campaign built in PageFly was inheriting typography from the Shopify theme. The resulting headline and offer hierarchy no longer matched the merchant's intended design, including on smaller screens.
+
+I corrected the inherited styling while keeping PageFly's merchant-controlled sizing. The repair focused on the affected styling so that the campaign content and page-builder controls remained usable.
+
+The delivery record includes desktop before/after screenshots at 1440 px and mobile comparisons at 390 px, saved CSS readback, and responsive checks in Chrome and WebKit. It shows a concrete layout repair with a visible comparison and a scoped rollback.
+
+This kind of work is useful when a page looks right in the builder but changes after it is placed inside the live theme.
+
+![Didasou campaign banner before and after the typography repair](didasou-beforeafter.png)
+
+### DTCUP AI Blog Post: a Shopify merchant workflow
+
+This DTCUP-owned application brings article preparation, editing and publishing controls into a merchant workflow. The creation screen combines the topic, search intent, language and brand settings in one brief.
+
+The editor lets the merchant review the article and featured image before taking the next publishing action. Draft, scheduling and publishing states need to be clear so that preparing content does not accidentally imply that it is already live.
+
+The case materials show the actual creation and editing interfaces used in the public Shopify App Store presentation. They demonstrate the product workflow and interface work, without making claims about content performance or automated business results.
+
+![DTCUP AI Blog Post article brief and merchant controls](dtcup-app-create.png)
+
+For more project context, visit my [portfolio](https://introduce.dtcup.com). For a similar project, send the current URL, the problem you want to solve and the expected result through [DTCUP](https://dtcup.com).
+
+
 ## How I approach projects
 
 I clarify the problem and the expected result before changing code. I prefer reusing a working implementation where it fits, then checking the actual flow on desktop and mobile. For storefront work, that includes the steps around the feature: a product-page improvement still needs a working Add to Cart button.
